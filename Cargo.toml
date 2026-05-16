@@ -1,0 +1,18 @@
+[package]
+name = "schema-coerce"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Coerce LLM JSON values to a simple field-schema: string->int, bool, float; strip wrapper objects; fill defaults. Forgiving structured-output recovery."
+authors = ["Mukunda Rao Katta <mukunda.vjcs6@gmail.com>"]
+license = "MIT OR Apache-2.0"
+repository = "https://github.com/MukundaKatta/schema-coerce"
+homepage = "https://github.com/MukundaKatta/schema-coerce"
+documentation = "https://docs.rs/schema-coerce"
+readme = "README.md"
+keywords = ["json", "schema", "coerce", "llm", "structured-output"]
+categories = ["parsing", "encoding"]
+exclude = [".github/*", "target/*"]
+
+[dependencies]
+serde_json = "1"
